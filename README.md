@@ -8,7 +8,7 @@ The project requirement was a basic calculator (display screen, clickable button
 **Company:** NextHikes IT Solutions
 
 ---
-
+  
 ## Table of Contents
 
 - [Features](#features) 
