@@ -14,7 +14,7 @@ The project requirement was a basic calculator (display screen, clickable button
 - [Features](#features) 
 - [Requirements](#requirements)
 - [How to Run](#how-to-run)
-- [Keyboard Shortcuts](#keyboard-shortcuts) 
+- [Keyboard Shortcuts](#keyboard-shortcuts)  
 - [How It Works](#how-it-works)
 - [Challenges and Fixes](#challenges-and-fixes)
 - [Project Structure](#project-structure)
