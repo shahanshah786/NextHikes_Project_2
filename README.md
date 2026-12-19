@@ -12,7 +12,7 @@ The project requirement was a basic calculator (display screen, clickable button
 ## Table of Contents
 
 - [Features](#features) 
-- [Requirements](#requirements)
+- [Requirements](#requirements) 
 - [How to Run](#how-to-run)
 - [Keyboard Shortcuts](#keyboard-shortcuts)  
 - [How It Works](#how-it-works)
