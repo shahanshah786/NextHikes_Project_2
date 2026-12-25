@@ -1,4 +1,4 @@
-# NextHikes_Project_2 – Advanced Calculator
+# NextHikes_Project_2 – Advanced Calculator 
 
 A desktop calculator built with **Python** and **Tkinter** as **Project ** of **NextHikes IT Solutions**.
 
